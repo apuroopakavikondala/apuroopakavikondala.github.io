@@ -12,14 +12,15 @@
 </h4>
 
 
-I am a sophomore at Purdue University, studying Computer Science, Creative Writing, and Entrepreneurship. I am passionate about building software that intersects with AI, storytelling, and mental health advocacy.
+I am a sophomore at Purdue University, studying Computer Science, Psychology, and Entrepreneurship. I am passionate about building software that intersects with AI, storytelling, and mental health advocacy.
 
 #### Currently:
-* Working as a **Software Engineering Intern** at Opus Inspection
 * Helping students succeed as a **Student Success TA** for _CS180: Object-Oriented Programming_
+* Serving as **Vice President** for _Purdue Mental Health Action Week_, a registered student organization that is working to foster an environment of advocacy around mental wellbeing
 * Serving as **Marketing Director** for _Purdue CAPS_, the university's official mental health resource
 
-#### At Purdue:
+#### Previously,:
+* Interned as a **Software Engineer** at Opus Inspection
 * Hired as a **Teaching Assistant** for OOP in Purdue’s CS department before being promoted to the Student Success TA role
 * Worked as a **Web App Developer**, for _Hack The Future_, Purdue's top CS club, where our team built an application for gambling recovery for Chicago nonprofit, ASafeHaven. Check out our team's demo here!
 
